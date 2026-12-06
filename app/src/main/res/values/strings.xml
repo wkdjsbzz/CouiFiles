@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Files</string>
+    <string name="title_root">Internal storage</string>
+
+    <string name="action_sort">Sort</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_more">More</string>
+    <string name="action_open">Open with</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_cut">Move</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_properties">Info</string>
+    <string name="action_new_folder">New folder</string>
+    <string name="action_show_hidden">Show hidden files</string>
+
+    <string name="sort_name">Name</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_date">Date modified</string>
+    <string name="sort_type">Type</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_ok">OK</string>
+    <string name="common_confirm">Confirm</string>
+
+    <string name="search_hint">Search this folder</string>
+    <string name="item_dir_summary">%1$d items</string>
+    <string name="item_file_summary">%1$s · %2$s</string>
+    <string name="empty_title">This folder is empty</string>
+    <string name="empty_subtitle">Nothing to show here yet.</string>
+    <string name="search_empty_title">No matches</string>
+    <string name="search_empty_subtitle">Try a different keyword.</string>
+
+    <string name="permission_title">Storage access needed</string>
+    <string name="permission_summary">Allow all files access so this app can browse and manage your storage.</string>
+    <string name="permission_grant">Allow access</string>
+
+    <string name="dialog_new_folder">New folder</string>
+    <string name="dialog_rename">Rename</string>
+    <string name="dialog_label_name">Name</string>
+    <string name="dialog_delete_title">Delete</string>
+    <string name="dialog_delete_summary">Delete \"%1$s\" permanently?</string>
+    <string name="dialog_properties">Info</string>
+
+    <string name="prop_path">Path</string>
+    <string name="prop_size">Size</string>
+    <string name="prop_modified">Modified</string>
+    <string name="prop_type">Type</string>
+    <string name="prop_items">Items</string>
+
+    <string name="type_folder">Folder</string>
+
+    <string name="toast_paste_done">Moved %1$d item(s)</string>
+    <string name="toast_copy_done">Copied %1$d item(s)</string>
+    <string name="toast_paste_failed">Could not paste here</string>
+    <string name="toast_delete_done">Deleted</string>
+    <string name="toast_delete_failed">Could not delete</string>
+    <string name="toast_rename_done">Renamed</string>
+    <string name="toast_rename_failed">Could not rename</string>
+    <string name="toast_create_done">Folder created</string>
+    <string name="toast_create_failed">Could not create folder</string>
+    <string name="toast_name_exists">A item with that name already exists</string>
+    <string name="toast_name_empty">Name cannot be empty</string>
+    <string name="toast_open_failed">No app can open this file</string>
+    <string name="toast_clip_empty">Nothing to paste</string>
+    <string name="toast_copied">Copied to clipboard</string>
+    <string name="toast_cut">Ready to move</string>
+</resources>
